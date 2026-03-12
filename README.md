@@ -97,7 +97,7 @@ Some important insights discovered during the analysis:
 
 1. Clone this repository
 2. Download the dataset from Kaggle
-3. Place the CSV files in the `data/` directory
+3. Place the CSV files in the `notebbok/` directory
 4. Run the Jupyter Notebook for data analysis
 5. Execute SQL queries in MySQL
 6. Open the Power BI dashboard to explore visualizations
